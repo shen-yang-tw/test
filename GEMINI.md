@@ -12,6 +12,7 @@
 - 本專案採用 `uv` 進行套件管理與環境管理。
 - 執行 Python 腳本或測試時，優先使用 `uv run python <script.py>`。
 - 專案虛擬環境位於 `.venv/`。
+- 只要新增（或變更）套件，就必須同步更新 `requirements.txt` 檔案（例如執行 `uv pip freeze > requirements.txt` 或 `uv export --no-hashes -o requirements.txt`）。
 
 ## 程式碼與教學規範
 - 遵循 PEP 8 命名與排版風格。
